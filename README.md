@@ -1,10 +1,3 @@
-## Meet My Tools
-
-Check out my tools site:  
-[**batcherss.netlify.app**](https://batcherss.netlify.app/)
-
----
-
-## GitHub Stats
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=140&section=header&text=USERNAME&fontColor=ff2d2d&fontSize=48&fontAlign=50&fontAlignY=52&stroke=1f1f1f&strokeWidth=1" alt="header" width="100%" /> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1200&color=C9C9C9&background=0D0D0D00&center=true&vCenter=true&width=480&height=30&lines=developer;building+things+quietly;less+noise%2C+more+code" alt="typing" /> <br/> <img src="https://img.shields.io/badge/Python-0d0d0d?style=flat-square&logo=python&logoColor=ff2d2d" /> <img src="https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&logo=typescript&logoColor=ff2d2d" /> <img src="https://img.shields.io/badge/Rust-0d0d0d?style=flat-square&logo=rust&logoColor=ff2d2d" /> <img src="https://img.shields.io/badge/Linux-0d0d0d?style=flat-square&logo=linux&logoColor=ff2d2d" /> <img src="https://img.shields.io/badge/Docker-0d0d0d?style=flat-square&logo=docker&logoColor=ff2d2d" /> <img src="https://img.shields.io/badge/PostgreSQL-0d0d0d?style=flat-square&logo=postgresql&logoColor=ff2d2d" /> </div> <br/>
 
 ![Batchers's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=Batcherss&theme=dark&show_icons=true)
